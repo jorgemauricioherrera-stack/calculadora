@@ -1,5 +1,5 @@
 # calculadora
-ACTIVIDAD FINAL: Calculadora básica
+#ACTIVIDAD FINAL: Calculadora básica
 # calculadora.py
 # Script básico para operaciones matemáticas
 numero_1 = float(input("Primer número: "))
